@@ -1,0 +1,13 @@
+spring:
+  application:
+    name: eCommerceBackend
+  data:
+    mongodb:
+      uri: mongodb://localhost:27017/ecommerce
+
+server:
+  port: 8081
+
+razorpay:
+  key_id: rzp_test_placeholder
+  key_secret: secret_placeholder
